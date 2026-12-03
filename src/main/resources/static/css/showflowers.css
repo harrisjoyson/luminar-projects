@@ -1,0 +1,308 @@
+
+/* ===================================
+   FLOWERS MART - SHOW FLOWERS PAGE
+====================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    min-height: 100vh;
+    padding: 50px 20px;
+
+    background:
+        radial-gradient(circle at top left, #dcedc8, transparent 40%),
+        radial-gradient(circle at bottom right, #c8e6c9, transparent 40%),
+        linear-gradient(135deg, #f1f8e9, #e8f5e9);
+}
+
+/* Main Container */
+
+.table-container {
+    width: 95%;
+    max-width: 1150px;
+    margin: 20px auto;
+
+    padding: 40px;
+
+    background: rgba(255, 255, 255, 0.97);
+
+    border-radius: 22px;
+
+    border: 1px solid #ffffff;
+
+    box-shadow:
+        0 15px 40px rgba(27, 94, 32, 0.12),
+        0 2px 8px rgba(0, 0, 0, 0.04);
+
+    animation: slideUp 0.7s ease;
+}
+
+/* Entrance Animation */
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Main Heading */
+
+h1 {
+    text-align: center;
+
+    color: #1b5e20;
+
+    font-size: 36px;
+    font-weight: 800;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 10px;
+}
+
+/* Sub Heading */
+
+h2 {
+    text-align: center;
+
+    color: #689f63;
+
+    font-size: 21px;
+    font-weight: 500;
+
+    margin-bottom: 35px;
+}
+
+/* Table Wrapper */
+
+.table-container table {
+    width: 100%;
+
+    border-collapse: separate;
+    border-spacing: 0;
+
+    overflow: hidden;
+
+    border-radius: 12px;
+
+    background: white;
+}
+
+/* Table Header */
+
+thead {
+    background: linear-gradient(135deg, #1b5e20, #43a047);
+
+    color: white;
+}
+
+th {
+    padding: 19px 15px;
+
+    text-align: center;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    letter-spacing: 0.5px;
+
+    color: white;
+}
+
+/* Table Data */
+
+td {
+    padding: 17px 15px;
+
+    text-align: center;
+
+    color: #37474f;
+
+    font-size: 15px;
+
+    border-bottom: 1px solid #e8f0e8;
+}
+
+/* Alternate Row Colors */
+
+tbody tr:nth-child(even) {
+    background: #f5faf5;
+}
+
+tbody tr:nth-child(odd) {
+    background: #ffffff;
+}
+
+/* Row Hover Effect */
+
+tbody tr:hover {
+    background: #e8f5e9;
+
+    transition: 0.3s ease;
+}
+
+/* Flower ID */
+
+tbody td:first-child {
+    color: #2e7d32;
+    font-weight: 700;
+}
+
+/* Flower Name */
+
+tbody td:nth-child(2) {
+    font-weight: 600;
+    color: #345b3b;
+}
+
+/* Action Column */
+
+td:last-child {
+    white-space: nowrap;
+}
+
+/* Edit Button */
+
+.edit-btn {
+    display: inline-block;
+
+    padding: 9px 18px;
+
+    background: #1976d2;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 7px;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    margin: 3px;
+
+    transition: all 0.3s ease;
+}
+
+.edit-btn:hover {
+    background: #0d47a1;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 12px rgba(25, 118, 210, 0.25);
+}
+
+/* Delete Button */
+
+.delete-btn {
+    display: inline-block;
+
+    padding: 9px 18px;
+
+    background: #e53935;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 7px;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    margin: 3px;
+
+    transition: all 0.3s ease;
+}
+
+.delete-btn:hover {
+    background: #b71c1c;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 12px rgba(229, 57, 53, 0.25);
+}
+
+/* Add New Flower Button */
+
+.back-btn {
+    display: inline-block;
+
+    margin-top: 30px;
+
+    padding: 14px 25px;
+
+    background: linear-gradient(135deg, #2e7d32, #43a047);
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 9px;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    transition: all 0.3s ease;
+
+    box-shadow: 0 5px 15px rgba(46, 125, 50, 0.18);
+}
+
+.back-btn:hover {
+    background: #1b5e20;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 18px rgba(46, 125, 50, 0.25);
+}
+
+/* Empty Table Message */
+
+td[colspan="5"] {
+    padding: 35px;
+
+    color: #78909c;
+
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* Responsive Design */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        padding: 20px 10px;
+    }
+
+    .table-container {
+        width: 100%;
+        padding: 20px 12px;
+        overflow-x: auto;
+    }
+
+    .table-container table {
+        min-width: 700px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+}

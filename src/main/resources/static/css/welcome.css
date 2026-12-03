@@ -1,0 +1,65 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #e8f5e9, #fce4ec, #fff8e1);
+}
+
+/* Main welcome box */
+.welcome-container {
+    text-align: center;
+    padding: 60px 70px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 20px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.12);
+    border: 1px solid #e8e8e8;
+}
+
+/* Heading */
+.welcome-container h1 {
+    font-size: 38px;
+    color: #2e7d32;
+    letter-spacing: 2px;
+    margin-bottom: 35px;
+}
+
+/* Button */
+.welcome-button {
+    display: inline-block;
+    padding: 14px 35px;
+    background-color: #4caf50;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 17px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+/* Hover effect */
+.welcome-button:hover {
+    background-color: #388e3c;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(76, 175, 80, 0.3);
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    .welcome-container {
+        margin: 20px;
+        padding: 40px 25px;
+    }
+
+    .welcome-container h1 {
+        font-size: 26px;
+    }
+}

@@ -1,0 +1,146 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background: linear-gradient(135deg, #e8f2e8, #f8fbf7, #e3eee4);
+}
+
+.edit-container {
+    width: 100%;
+    max-width: 520px;
+    padding: 38px;
+    background: #ffffff;
+    border-radius: 22px;
+    border: 1px solid #e0ebe1;
+    box-shadow: 0 20px 55px rgba(37, 77, 49, 0.12);
+    position: relative;
+    overflow: hidden;
+}
+
+.edit-container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 6px;
+    width: 100%;
+    background: linear-gradient(90deg, #28563a, #78b98b, #c0dfc5);
+}
+
+.form-heading {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.subtitle {
+    font-size: 11px;
+    font-weight: 700;
+    color: #80a88a;
+    letter-spacing: 3px;
+}
+
+.form-heading h1 {
+    color: #28563a;
+    font-size: 29px;
+    margin: 10px 0;
+}
+
+.form-heading p {
+    font-size: 14px;
+    color: #89968b;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    color: #3f5946;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 13px 0 7px;
+}
+
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    padding: 13px 14px;
+    border-radius: 10px;
+    border: 1px solid #dce8dd;
+    background: #f9fbf9;
+    color: #354b3b;
+    font-size: 15px;
+    outline: none;
+    transition: 0.25s;
+}
+
+input:focus {
+    border-color: #73ad83;
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(115, 173, 131, 0.13);
+}
+
+.form-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.update-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #28563a, #43845a);
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.update-btn:hover {
+    background: linear-gradient(135deg, #1c432c, #34734b);
+    transform: translateY(-2px);
+    box-shadow: 0 7px 18px rgba(40, 86, 58, 0.2);
+}
+
+.cancel-btn {
+    display: block;
+    text-align: center;
+    width: 100%;
+    padding: 13px;
+    border-radius: 10px;
+    text-decoration: none;
+    background: #edf3ee;
+    color: #4b6652;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.25s;
+}
+
+.cancel-btn:hover {
+    background: #dfeae1;
+}
+
+@media(max-width: 550px) {
+    .edit-container {
+        padding: 27px 20px;
+    }
+
+    .form-heading h1 {
+        font-size: 24px;
+    }
+}
